@@ -1,0 +1,64 @@
+{
+  "snapshotDate": "2026-07-16",
+  "release": "1.0.0",
+  "theme": "theme10",
+  "layouts": {
+    "active": 218,
+    "native": 83,
+    "extension": 135,
+    "removed": 7,
+    "pendingLatestChanges": 5,
+    "failedLatestChanges": 0
+  },
+  "baselineVisualAudit": {
+    "slides": 219,
+    "passed": 219,
+    "failed": 0,
+    "warnings": 13,
+    "checkedAt": "2026-07-14T01:06:39.353Z"
+  },
+  "pendingLayouts": [
+    "yonyou_ext_001",
+    "yonyou_ext_002",
+    "yonyou_ext_003",
+    "yonyou_ext_011",
+    "yonyou_ext_012"
+  ],
+  "manualReviewOpenLayouts": [
+    "theme10_page080",
+    "theme10_page083",
+    "theme10_page086",
+    "theme10_page089",
+    "theme10_page092"
+  ],
+  "removedLayouts": [
+    "theme10_page002",
+    "theme10_page003",
+    "theme10_page004",
+    "theme10_page005",
+    "theme10_page051",
+    "theme10_page052",
+    "theme10_page068"
+  ],
+  "reviewBatches": [
+    { "batch": 1, "layouts": 20, "status": "confirmed" },
+    { "batch": 2, "layouts": 20, "status": "confirmed" },
+    { "batch": 3, "layouts": 18, "status": "confirmed" },
+    { "batch": 4, "layouts": 19, "status": "confirmed_with_manual_followups" },
+    { "batch": 5, "layouts": 20, "status": "in_progress" },
+    { "batch": 6, "layouts": 20, "status": "pending" },
+    { "batch": 7, "layouts": 20, "status": "pending" },
+    { "batch": 8, "layouts": 20, "status": "pending" },
+    { "batch": 9, "layouts": 20, "status": "pending" },
+    { "batch": 10, "layouts": 20, "status": "pending" },
+    { "batch": 11, "layouts": 20, "status": "pending" },
+    { "batch": 12, "layouts": 1, "status": "pending" }
+  ],
+  "verification": {
+    "snapshotDate": "2026-07-16",
+    "historicalNpmTest": { "passed": 43, "failed": 0, "reproducibleInCurrentSnapshot": false },
+    "layoutOverrideTest": { "passed": 3, "failed": 0 },
+    "layoutAudit": { "active": 218, "disabledUnregistered": 5, "issues": 0 },
+    "changeLedger": { "active": 218, "removed": 7, "pending": 5, "failed": 0 }
+  }
+}

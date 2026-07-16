@@ -1,0 +1,6 @@
+interface:
+  display_name: "Yonyou PPT"
+  short_description: "Generate editable Yonyou red-white presentation decks"
+  icon_small: "./assets/skill/yonyou-ppt-small.png"
+  icon_large: "./assets/skill/yonyou-ppt.png"
+  default_prompt: "Use $yonyou-ppt to turn my presentation goal into an editable Yonyou-style HTML deck."

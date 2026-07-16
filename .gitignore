@@ -1,0 +1,13 @@
+.DS_Store
+.playwright-cli/
+output/
+交接包/
+
+**/node_modules/
+**/output/
+**/.vite/
+**/coverage/
+**/*.log
+
+*.zip
+*.tar.gz
