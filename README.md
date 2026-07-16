@@ -34,5 +34,4 @@ npm run test:yonyou:layout-overrides
 
 ## 完整审核证据
 
-仓库不直接收录大体积的渲染结果、PPTX 和截图证据，以避免 Git 历史持续膨胀。完整的 2026-07-16 交接包作为 GitHub Release 附件发布，其文件应与仓库中的清单和校验值一致。
-
+仓库不直接收录大体积的渲染结果、PPTX 和截图证据，以避免 Git 历史持续膨胀。完整的 2026-07-16 交接包在 [handoff-2026-07-16 Release](https://github.com/chaojie1988/ppt-yonyou/releases/tag/handoff-2026-07-16) 中提供，其文件应与仓库中的清单和校验值一致。
